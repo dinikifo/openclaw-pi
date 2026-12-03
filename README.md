@@ -103,3 +103,17 @@ memory/
 - This project intentionally avoids arbitrary shell execution.
 - Each CLI/script tool must be explicitly registered in `app/tools/registry.py`.
 - Approval-gated tools are not executed until the user approves them in the UI.
+
+## AI-assistance disclosure
+
+This project was created by a human author with significant assistance from
+an AI coding assistant.
+
+The AI was used for:
+
+- Brainstorming the architecture and feature set.
+- Iterating on the interpreter logic and JSON runtime design.
+- Helping refine the GUI bridge and example scripts.
+- Producing and polishing documentation like this README.
+
+All code and decisions were reviewed and accepted by a human before being committed.
